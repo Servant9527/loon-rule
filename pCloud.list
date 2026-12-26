@@ -1,0 +1,8 @@
+# NAME: pCloud
+# AUTHOR: Servant9527
+# UPDATED: 2026-12-21
+# DESC: pCloud domains, fixed to 落地 group
+
+DOMAIN-SUFFIX,pcloud.com
+DOMAIN-SUFFIX,pcloud.link
+DOMAIN-SUFFIX,pcloud.me
